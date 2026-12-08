@@ -66,7 +66,7 @@ quellen:
     art: aggregator
   - url: https://dochornberlin.de/
     titel: Doc Horn & The Hornbabes, Startseite mit kommenden Konzerten
-    abgerufenAm: 2026-10-16
+    abgerufenAm: 2026-12-08
     felder: [ort, lineupWeitere, durchfuehrung, kurzbeschreibung, body:termin, body:musik]
     art: offiziell
   - url: https://www.rockin-wildcat.com/rwc/guide
