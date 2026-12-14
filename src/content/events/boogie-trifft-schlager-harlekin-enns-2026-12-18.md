@@ -77,7 +77,7 @@ quellen:
     art: offiziell
   - url: https://www.tanzclub-harlekin.at/veranstaltungen
     titel: Veranstaltungen (Tanzclub Harlekin)
-    abgerufenAm: 2026-10-07
+    abgerufenAm: 2026-12-14
     felder: [beginn, ort, djs, veranstalter, veranstalterUrl, links, reihe, reiheName, name, aliases, kurzbeschreibung, durchfuehrung, body:termin, body:reihe]
     art: offiziell
   - url: https://www.tanzclub-harlekin.at/verein
