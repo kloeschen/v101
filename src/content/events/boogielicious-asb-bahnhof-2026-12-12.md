@@ -22,7 +22,7 @@ preise:
 eintritt: beziffert
 ticketUrl: https://asb-bahnhof.reservix.de/tickets-boogielicious-deutsch-niederlaendisches-boogie--blues-und-jazz-trio-in-barsinghausen-asb-bahnhof-barsinghausen-am-12-12-2026/e2583285
 genres: [boogie-woogie]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.asb-bahnhof-barsinghausen.de/2026/05/19/12-12-2026-boogielicious/
 redaktionsnotiz: >-
