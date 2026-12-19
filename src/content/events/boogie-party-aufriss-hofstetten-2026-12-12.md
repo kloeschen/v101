@@ -13,7 +13,7 @@ region: niederoesterreich
 djs: [DJ Pete, DJ Franz]
 eintritt: unveroeffentlicht
 genres: [boogie-woogie-tanz]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 redaktionsnotiz: >-
   JAHR: Der Flyer nennt nur "Samstag 12.12." ohne Jahreszahl. Das Jahr
   belegt die Datumszeile auf boogie.at ("Sa., 12.12.2026 - 20:00"); der
