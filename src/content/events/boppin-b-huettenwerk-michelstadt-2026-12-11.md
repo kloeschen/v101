@@ -21,7 +21,7 @@ preise:
     hinweis: laut Ticketshop inklusive aller Abwicklungskosten
 ticketUrl: https://huettenwerk.ticket.io/zR3GHELr/
 genres: [rocknroll, rockabilly]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.huettenwerk.events/live-event-programm/196-boppin-b-the-riwwels-2026-12-11.html
 redaktionsnotiz: >-
