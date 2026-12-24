@@ -61,7 +61,7 @@ quellen:
     art: offiziell
   - url: https://bwcro.de/event/vorsilvester-party/
     titel: Vorsilvester Party (1. BWC Rosenheim 2000 e.V.)
-    abgerufenAm: 2026-10-15
+    abgerufenAm: 2026-12-24
     felder: [beginn, ort, region, veranstalter, veranstalterUrl, name, durchfuehrung, links, body:termin]
     art: offiziell
   - url: https://bwcro.de/wp-json/tribe/events/v1/events?start_date=2026-10-15
