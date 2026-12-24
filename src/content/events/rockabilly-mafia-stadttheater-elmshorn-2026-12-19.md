@@ -14,7 +14,7 @@ region: schleswig-holstein
 lineupWeitere: [Rockabilly Mafia]
 eintritt: unveroeffentlicht
 genres: [rockabilly]
-durchfuehrung: ausverkauft
+durchfuehrung: stattgefunden
 durchfuehrungHinweis: Das Stadttheater Elmshorn führte den Abend am 13. Oktober 2026 als ausverkauft.
 links:
   website: https://www.stadttheater-elmshorn.de/index.php?auswahl=3093
