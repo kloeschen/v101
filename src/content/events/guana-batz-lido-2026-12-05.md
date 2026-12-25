@@ -23,7 +23,7 @@ preise:
     waehrung: EUR
 ticketUrl: https://www.36-tickets.de/produkte/1069-tickets-guana-batz-lido-berlin-am-05-12-2026
 genres: [psychobilly, neo-rockabilly]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.lido-berlin.de/events/2026-12-05-guana-batz
 redaktionsnotiz: >-
