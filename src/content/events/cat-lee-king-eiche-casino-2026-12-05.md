@@ -13,7 +13,7 @@ region: berlin
 lineupWeitere: [Cat Lee King and his Cocks]
 eintritt: unveroeffentlicht
 genres: [rocknroll, blues, jump-blues, rhythm-and-blues]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.rockin-wildcat.com/rwc/events/cat-lee-king-and-his-cocks
 redaktionsnotiz: >-
