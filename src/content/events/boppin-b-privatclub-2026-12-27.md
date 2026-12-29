@@ -23,7 +23,7 @@ preise:
     waehrung: EUR
 ticketUrl: https://loveyourartist.com/de/profiles/milchmadchen-musikkultur-gmbh-GELVIM/events/boppin-b-christmas-over-berlin-1EZJBA
 genres: [rockabilly, rocknroll]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://privatclub-berlin.de/event/boppin-b-2-2-2-2-2-2-2-2/
 redaktionsnotiz: >-

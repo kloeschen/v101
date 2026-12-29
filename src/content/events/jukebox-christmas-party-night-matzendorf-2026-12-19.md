@@ -28,7 +28,7 @@ preise:
     waehrung: EUR
 ticketUrl: https://www.simmatthi.at/buchen
 genres: [rocknroll, boogie-woogie]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.simmatthi.at/
 redaktionsnotiz: >-

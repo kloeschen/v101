@@ -17,7 +17,7 @@ veranstalterUrl: https://www.tanzschule.at/
 djs: [DJ.K, DJ Walter]
 eintritt: unveroeffentlicht
 genres: [boogie-woogie-tanz]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.tanzschule.at/newsbeitrag/fox-boogie-nacht-jeden-donnerstag-beim-hippmann-in-regau/
 redaktionsnotiz: >-
