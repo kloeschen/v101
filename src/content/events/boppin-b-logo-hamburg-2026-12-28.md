@@ -23,7 +23,7 @@ preise:
     waehrung: EUR
 ticketUrl: https://logo.stager.co/shop/default/events/111609544
 genres: [rockabilly, rocknroll]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.logohamburg.de/event/boppin-b_111609544/
 redaktionsnotiz: >-
