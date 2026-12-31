@@ -19,7 +19,7 @@ preise:
     betrag: 18
     waehrung: EUR
     hinweis: nur mit Anmeldung per E-Mail beim Verein; gültig erst nach Zahlungseingang, keine Rückerstattung
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://bwcro.de/event/vorsilvester-party/
 redaktionsnotiz: >-

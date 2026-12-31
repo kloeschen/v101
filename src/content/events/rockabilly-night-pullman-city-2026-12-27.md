@@ -40,7 +40,7 @@ preise:
     hinweis: allgemeine Tageskarte der Westernstadt, kein eigenes Konzertticket
 ticketUrl: https://shop.pullmancity.de/tickets/2026/12/27
 genres: [rockabilly, rocknroll-tanz, boogie-woogie-tanz]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.pullmancity.de/events-shows-musik/events/rockabilly-night
 redaktionsnotiz: >-
