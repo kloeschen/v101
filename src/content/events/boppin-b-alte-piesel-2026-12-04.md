@@ -21,7 +21,7 @@ preise:
     betrag: 25
     waehrung: EUR
 genres: [rocknroll, rockabilly]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.altepiesel.de/
 redaktionsnotiz: >-
