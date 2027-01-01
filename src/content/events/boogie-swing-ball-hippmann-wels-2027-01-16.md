@@ -76,7 +76,7 @@ redaktionsnotiz: >-
 quellen:
   - url: https://www.tanzschule.at/newsbeitrag/boogie-swing-ball/
     titel: Boogie & Swing Ball 2027 (Tanzschule Hippmann)
-    abgerufenAm: 2026-10-14
+    abgerufenAm: 2027-01-01
     felder: [ort, veranstalter, veranstalterUrl, lineupWeitere, djs, eintritt, preise, ticketUrl, links, name, aliases, kurzbeschreibung, durchfuehrung, body:termin, body:lineup, body:eintritt]
     art: offiziell
   - url: https://www.tanzschule.at/events/

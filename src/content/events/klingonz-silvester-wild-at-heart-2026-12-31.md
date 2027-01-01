@@ -14,7 +14,7 @@ lineupWeitere: [Klingonz, Evil Devil, Church Of Confidence]
 djs: [DJ Skalex]
 eintritt: unveroeffentlicht
 genres: [psychobilly, rockabilly]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.rockin-wildcat.com/rwc/events/klingonz-evil-devil
 redaktionsnotiz: >-
