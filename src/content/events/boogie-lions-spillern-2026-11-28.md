@@ -17,7 +17,7 @@ veranstalterUrl: https://www.boogielions.at/
 djs: [DJ Sascha]
 eintritt: unveroeffentlicht
 genres: [boogie-woogie-tanz]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.boogielions.at/veranstaltungen
 redaktionsnotiz: >-

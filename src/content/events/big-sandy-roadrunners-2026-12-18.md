@@ -14,7 +14,7 @@ lineupWeitere: [Big Sandy & the Fly-Rite Boys, Round Up Boys]
 djs: [DJ Don Arnoldo]
 eintritt: unveroeffentlicht
 genres: [rocknroll, country, rockabilly]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.rockin-wildcat.com/rwc/events/big-sandy-the-fly-rite-boys-round-up-boys
 redaktionsnotiz: >-
