@@ -22,7 +22,7 @@ preise:
 eintritt: beziffert
 kinder: nein
 genres: [boogie-woogie-tanz]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.tanzclub-harlekin.at/veranstaltungen
 redaktionsnotiz: >-
