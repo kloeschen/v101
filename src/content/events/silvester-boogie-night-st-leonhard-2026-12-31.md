@@ -23,7 +23,7 @@ preise:
     hinweis: inklusive Eintritt, Silvesterbuffet, Mehlspeisen und Mitternachtssekt; ohne Buffet laut Anmeldeformular 20 Euro weniger
 ticketUrl: https://fives.at/event/silvester-boogie-night-2026
 genres: [boogie-woogie-tanz]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://fives.at/event/silvester-boogie-night-2026
 redaktionsnotiz: >-

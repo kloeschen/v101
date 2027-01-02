@@ -22,7 +22,7 @@ preise:
     waehrung: EUR
     hinweis: pro Person, inklusive Sektempfang, Buffet, Mitternachtssekt und Gulaschsuppe
 genres: [boogie-woogie-tanz]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://bwc-gmunden.jimdofree.com/club-aktivit%C3%A4ten/
 redaktionsnotiz: >-

@@ -23,7 +23,7 @@ preise:
 eintritt: beziffert
 ticketUrl: https://colos-saal.reservix.de/p/reservix/event/2563496
 genres: [rockabilly, rocknroll]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.colos-saal.de/komplettes-programm/programm-nach-genres/rockabilly/boppin-b-4290.html
 redaktionsnotiz: >-

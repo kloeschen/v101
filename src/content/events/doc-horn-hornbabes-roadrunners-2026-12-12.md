@@ -13,7 +13,7 @@ region: berlin
 lineupWeitere: [Doc Horn & The Hornbabes]
 eintritt: unveroeffentlicht
 genres: [rocknroll, jump-blues]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.rockin-wildcat.com/rwc/events/doc-horn-the-hornbabes-4
 redaktionsnotiz: >-

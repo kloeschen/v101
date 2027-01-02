@@ -22,7 +22,7 @@ preise:
     hinweis: beim Onlinekauf können zusätzliche Gebühren anfallen
 ticketUrl: https://www.frankfurtticket.de/tickets/silvestersause-18585.78575/
 genres: [rocknroll]
-durchfuehrung: geplant
+durchfuehrung: stattgefunden
 links:
   website: https://www.buergerhaeuser-dreieich.de/programm/veranstaltungen/silvestersause
 redaktionsnotiz: >-
